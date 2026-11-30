@@ -1,0 +1,34 @@
+{
+  "name": "deepbook-inspector",
+  "version": "0.1.0",
+  "description": "Inspect a DeepBook V3 BalanceManager — free/locked/settled balances, open orders, and DEEP fee health (read-only)",
+  "type": "module",
+  "main": "src/feeGate.mjs",
+  "bin": {
+    "deepbook-inspect": "inspect.mjs"
+  },
+  "scripts": {
+    "inspect": "node inspect.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "keywords": [
+    "sui",
+    "deepbook",
+    "deepbook-v3",
+    "balancemanager",
+    "clob",
+    "trading-bot"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/suikit/deepbook-inspector.git"
+  },
+  "dependencies": {
+    "@mysten/deepbook-v3": "^3.0.1",
+    "@mysten/sui": "^3.0.1",
+    "dotenv": "^17.2.3"
+  }
+}
